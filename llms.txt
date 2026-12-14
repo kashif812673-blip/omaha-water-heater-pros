@@ -32,7 +32,7 @@ Address: 1426 Military Ave, Omaha, NE 68131
 ## Company
 
 - [About](https://omahawaterheaterpros.com/about/): About Omaha Water Heater Pros, a free referral service.
-- [Reviews](https://omahawaterheaterpros.com/reviews/): Customer reviews.
+- [How It Works](https://omahawaterheaterpros.com/how-it-works/): How the free referral service works.
 - [FAQs](https://omahawaterheaterpros.com/faqs/): Frequently asked questions about water heater repair, costs and service visits in Omaha.
 - [Contact](https://omahawaterheaterpros.com/contact/): Contact details and phone number.
 - [Blog](https://omahawaterheaterpros.com/blog/): Water heater guides for Omaha homeowners.
